@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parallaxa</title>
+<meta name="description" content="Parallaxa: the truth of something shows up when different views are held together. Home of DealLens.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root{--green:#1d3a2a;--amber:#a85a14;--ink:#1c1f1d;--muted:#5a625d;--paper:#f7f4ee;--line:#d9d3c7}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:17px;line-height:1.6}
+  a{color:var(--green)}
+  .wrap{max-width:880px;margin:0 auto;padding:0 28px}
+  header{padding:28px 0;display:flex;justify-content:space-between;align-items:center}
+  .mark{font-family:"Source Serif 4",serif;font-weight:600;font-size:20px;letter-spacing:.02em;color:var(--green);text-decoration:none}
+  nav a{margin-left:22px;font-size:15px;text-decoration:none;color:var(--muted)}
+  nav a:hover{color:var(--green)}
+  .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding:56px 0 72px}
+  h1{font-family:"Source Serif 4",serif;font-weight:600;font-size:64px;line-height:1.05;margin:0 0 18px;color:var(--green)}
+  .lead{font-family:"Source Serif 4",serif;font-size:26px;line-height:1.35;margin:0 0 14px}
+  .lead em{color:var(--amber);font-style:normal}
+  .say{color:var(--muted);font-size:15px;margin:0}
+  svg{width:100%;height:auto}
+  section{border-top:1px solid var(--line);padding:56px 0}
+  .tag{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin:0 0 10px}
+  h2{font-family:"Source Serif 4",serif;font-weight:600;font-size:34px;line-height:1.2;margin:0 0 22px;color:var(--green)}
+  .three{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .three h3{font-size:17px;font-weight:600;margin:0 0 6px}
+  .three p{margin:0;color:var(--muted);font-size:15.5px}
+  .close{font-family:"Source Serif 4",serif;font-size:22px;line-height:1.45;margin:30px 0 0;max-width:680px}
+  .product{background:#fff;border:1px solid var(--line);border-left:6px solid var(--green);padding:28px 30px}
+  .product h3{font-family:"Source Serif 4",serif;font-size:28px;margin:0 0 6px;color:var(--green)}
+  .product p{margin:0 0 14px}
+  .btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;padding:10px 18px;font-weight:500;font-size:15px}
+  .btn:hover{background:#2a5040}
+  .small{font-size:14px;color:var(--muted)}
+  footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:14px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  @media (max-width:720px){
+    .hero{grid-template-columns:1fr;padding:32px 0 48px}
+    h1{font-size:48px}.lead{font-size:22px}
+    .three{grid-template-columns:1fr}
+    nav a{margin-left:14px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="mark" href="#">Parallaxa</a>
+    <nav><a href="#name">The name</a><a href="#building">What we're building</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1>Parallaxa</h1>
+      <p class="lead">The truth of something shows up when <em>different views are held together.</em></p>
+      <p class="say">Say it pa-ra-LAX-a.</p>
+    </div>
+    <svg viewBox="0 0 360 300" role="img" aria-label="Two viewpoints looking at one star; the angle between them reveals its distance">
+      <circle cx="180" cy="46" r="9" fill="#a85a14"/>
+      <g stroke="#a85a14" stroke-width="1.2" opacity=".5"><line x1="180" y1="30" x2="180" y2="62"/><line x1="164" y1="46" x2="196" y2="46"/></g>
+      <line x1="60" y1="250" x2="180" y2="46" stroke="#1d3a2a" stroke-width="2"/>
+      <line x1="300" y1="250" x2="180" y2="46" stroke="#1d3a2a" stroke-width="2"/>
+      <line x1="60" y1="250" x2="300" y2="250" stroke="#1d3a2a" stroke-width="1.5" stroke-dasharray="5 5"/>
+      <path d="M168 66 A22 22 0 0 0 192 66" fill="none" stroke="#a85a14" stroke-width="2"/>
+      <circle cx="60" cy="250" r="12" fill="#f7f4ee" stroke="#1d3a2a" stroke-width="2"/>
+      <circle cx="300" cy="250" r="12" fill="#f7f4ee" stroke="#1d3a2a" stroke-width="2"/>
+      <circle cx="60" cy="250" r="4" fill="#1d3a2a"/><circle cx="300" cy="250" r="4" fill="#1d3a2a"/>
+      <text x="60" y="284" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="#5a625d">one view</text>
+      <text x="300" y="284" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="#5a625d">another view</text>
+      <text x="180" y="238" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="#5a625d">the wider the gap, the sharper the answer</text>
+    </svg>
+  </div>
+
+  <section id="name">
+    <p class="tag">The name</p>
+    <h2>Parallax, from the Greek <i>parallaxis</i>, "change"</h2>
+    <p>Parallax is the way one object seems to shift when you look at it from different positions. Three things about it say what this company is about.</p>
+    <div class="three">
+      <div><h3>It measures what we can't reach</h3><p>Astronomers use parallax to find the distance to stars beyond our solar system. Seeing one thing from two positions isn't confusion: it's how you learn how far away it really is.</p></div>
+      <div><h3>It is how we see depth</h3><p>Our two eyes sit in different places, so each sees a slightly different picture. One eye alone sees a flat image; two views together give depth.</p></div>
+      <div><h3>The wider the gap, the sharper the answer</h3><p>The longer the line between the two viewpoints, the more precise the measurement. The more different the views, the clearer the picture.</p></div>
+    </div>
+    <p class="close">Most things are neither good nor bad on their own. They fit, or they don't, depending on where you stand. We build tools that put the different views side by side.</p>
+  </section>
+
+  <section id="building">
+    <p class="tag">What we're building</p>
+    <div class="product">
+      <h3>DealLens</h3>
+      <p>A first read on a small-business acquisition that every side can check. One deal, four lenses: the lender, the investor, the buyer and the seller each see the same deal from where they stand, with a source behind every claim.</p>
+      <a class="btn" href="https://yashu-babson.github.io/DealLens/">Try the prototype</a>
+      <p class="small" style="margin:12px 0 0">An early prototype. Everything you enter stays in your browser.</p>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <span>Parallaxa · Boston and Paris · Founded by Yashu Huang</span>
+    <span><a href="mailto:yhuang7@babson.edu">yhuang7@babson.edu</a></span>
+  </footer>
+</div>
+</body>
+</html>
