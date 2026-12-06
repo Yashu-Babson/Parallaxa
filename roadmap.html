@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roadmap · Parallaxa</title>
+<meta name="description" content="What Parallaxa is building next, shaped by the people who use it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root{--green:#1d3a2a;--g2:#2e6b4a;--amber:#a85a14;--ink:#1c1f1d;--muted:#5a625d;--paper:#f7f4ee;--line:#d9d3c7}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:17px;line-height:1.65}
+  a{color:var(--green)}
+  .wrap{max-width:760px;margin:0 auto;padding:0 28px}
+  header{padding:28px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+  .mark{font-family:"Source Serif 4",serif;font-weight:600;font-size:20px;letter-spacing:.02em;color:var(--green);text-decoration:none}
+  nav a{margin-left:22px;font-size:15px;text-decoration:none;color:var(--muted)}
+  nav a:hover,nav a.on{color:var(--green)}
+  nav a.on{font-weight:600}
+  h1{font-family:"Source Serif 4",serif;font-weight:600;font-size:46px;line-height:1.1;margin:40px 0 18px;color:var(--green)}
+  h2{font-family:"Source Serif 4",serif;font-weight:600;font-size:26px;line-height:1.25;margin:0 0 6px;color:var(--green)}
+  .intro{font-size:18px;color:var(--ink);margin:0 0 30px}
+  .tag{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin:0 0 6px}
+  .muted{color:var(--muted)}
+  footer{border-top:1px solid var(--line);margin-top:64px;padding:28px 0 40px;font-size:14px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  th{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;padding:12px 16px;border-bottom:1px solid var(--line)}
+  td{padding:12px 16px;border-bottom:1px solid #ece7dd;font-size:15.5px;vertical-align:top}
+  tr:last-child td{border-bottom:none}
+  .st{display:inline-block;font-size:13px;font-weight:600;border-radius:6px;padding:2px 9px;white-space:nowrap}
+  .prod{font-size:13px;color:var(--muted)}
+  .ask{display:inline-block;margin:0 0 28px;padding:12px 18px;border:1.5px solid var(--green);border-radius:8px;text-decoration:none;font-weight:600}
+  .ask:hover{background:#eef5f0}
+  @media (max-width:640px){h1{font-size:36px} nav a{margin-left:0;margin-right:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="mark" href="/">Parallaxa</a>
+    <nav><a href="/story.html">Story</a><a href="/journal.html">Journal</a><a href="/roadmap.html" class="on">Roadmap</a></nav>
+  </header>
+
+  <h1>Roadmap</h1>
+  <p class="intro">What’s done, what’s in progress, and what comes next. If there’s something you’d like built first, I’d love to hear from you. See the <a href="/journal.html">journal</a> for what changed and why.</p>
+  <a class="ask" href="mailto:yashu@parallaxa.io?subject=Roadmap%20request">&rarr; Suggest something</a>
+  <table>
+    <tr><th>Feature</th><th>Status</th></tr>
+    <tr><td>Deal Screen: your own buy box, four lenses (lender, investor, buyer, seller)<br><span class="prod">DealLens</span></td><td><span class="st" style="background:#e3f1e7;color:#1f6a3a">Done</span></td></tr>
+    <tr><td>Investment journal: every screen saved with its reasons<br><span class="prod">DealLens</span></td><td><span class="st" style="background:#e3f1e7;color:#1f6a3a">Done</span></td></tr>
+    <tr><td>Two-page tearsheet for lenders and investors, with sources<br><span class="prod">DealLens</span></td><td><span class="st" style="background:#e3f1e7;color:#1f6a3a">Done</span></td></tr>
+    <tr><td>Sample seller view in plain language<br><span class="prod">DealLens</span></td><td><span class="st" style="background:#e3f1e7;color:#1f6a3a">Done</span></td></tr>
+    <tr><td>Three-party prototype: buyer, seller and broker views<br><span class="prod">DealLens</span></td><td><span class="st" style="background:#e3f1e7;color:#1f6a3a">Done</span></td></tr>
+    <tr><td>Test the seller view with real sellers and brokers<br><span class="prod">DealLens</span></td><td><span class="st" style="background:#e3eef8;color:#245a8a">In progress</span></td></tr>
+    <tr><td>Searchers using Deal Screen on live deals<br><span class="prod">DealLens</span></td><td><span class="st" style="background:#e3eef8;color:#245a8a">In progress</span></td></tr>
+    <tr><td>Draft shared templates with a search investor or program<br><span class="prod">DealLens</span></td><td><span class="st" style="background:#e3eef8;color:#245a8a">In progress</span></td></tr>
+    <tr><td>Search type and non-SBA debt (self-funded, seller notes, other loans)<br><span class="prod">DealLens</span></td><td><span class="st" style="background:#fdf3e7;color:#8a4a10">Next</span></td></tr>
+    <tr><td>SBA ownership eligibility check<br><span class="prod">DealLens</span></td><td><span class="st" style="background:#fdf3e7;color:#8a4a10">Next</span></td></tr>
+    <tr><td>Generate the seller view from any screened deal<br><span class="prod">DealLens</span></td><td><span class="st" style="background:#fdf3e7;color:#8a4a10">Next</span></td></tr>
+    <tr><td>Replies from seller and broker, section by section<br><span class="prod">DealLens</span></td><td><span class="st" style="background:#fdf3e7;color:#8a4a10">Next</span></td></tr>
+    <tr><td>One-page search update for investors, from the journal<br><span class="prod">DealLens</span></td><td><span class="st" style="background:#fdf3e7;color:#8a4a10">Next</span></td></tr>
+    <tr><td>Text-based PDF export, Letter or A4<br><span class="prod">DealLens</span></td><td><span class="st" style="background:#fdf3e7;color:#8a4a10">Next</span></td></tr>
+    <tr><td>Web app with accounts and opt-in sharing<br><span class="prod">DealLens</span></td><td><span class="st" style="background:#eceae4;color:#5a625d">Later</span></td></tr>
+    <tr><td>Financing rules for Europe<br><span class="prod">DealLens</span></td><td><span class="st" style="background:#eceae4;color:#5a625d">Later</span></td></tr>
+    <tr><td>Anonymous benchmarks, once there is enough data<br><span class="prod">DealLens</span></td><td><span class="st" style="background:#eceae4;color:#5a625d">Later</span></td></tr>
+  </table>
+  <footer>
+    <span>Parallaxa · Boston and Paris · Founded by Yashu Huang</span>
+    <span><a href="mailto:yashu@parallaxa.io">yashu@parallaxa.io</a></span>
+  </footer>
+</div>
+</body>
+</html>

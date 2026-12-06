@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journal · Parallaxa</title>
+<meta name="description" content="How Parallaxa is being built, milestone by milestone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root{--green:#1d3a2a;--g2:#2e6b4a;--amber:#a85a14;--ink:#1c1f1d;--muted:#5a625d;--paper:#f7f4ee;--line:#d9d3c7}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:17px;line-height:1.65}
+  a{color:var(--green)}
+  .wrap{max-width:760px;margin:0 auto;padding:0 28px}
+  header{padding:28px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+  .mark{font-family:"Source Serif 4",serif;font-weight:600;font-size:20px;letter-spacing:.02em;color:var(--green);text-decoration:none}
+  nav a{margin-left:22px;font-size:15px;text-decoration:none;color:var(--muted)}
+  nav a:hover,nav a.on{color:var(--green)}
+  nav a.on{font-weight:600}
+  h1{font-family:"Source Serif 4",serif;font-weight:600;font-size:46px;line-height:1.1;margin:40px 0 18px;color:var(--green)}
+  h2{font-family:"Source Serif 4",serif;font-weight:600;font-size:26px;line-height:1.25;margin:0 0 6px;color:var(--green)}
+  .intro{font-size:18px;color:var(--ink);margin:0 0 30px}
+  .tag{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin:0 0 6px}
+  .muted{color:var(--muted)}
+  footer{border-top:1px solid var(--line);margin-top:64px;padding:28px 0 40px;font-size:14px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  .entry{border-top:1px solid var(--line);padding:28px 0}
+  .entry .date{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);margin:0 0 4px}
+  .entry p{margin:8px 0 0}
+  .learned{background:#eef5f0;border-left:4px solid var(--g2);padding:10px 14px;font-size:15.5px;margin-top:14px!important}
+  @media (max-width:640px){h1{font-size:36px} nav a{margin-left:0;margin-right:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="mark" href="/">Parallaxa</a>
+    <nav><a href="/story.html">Story</a><a href="/journal.html" class="on">Journal</a><a href="/roadmap.html">Roadmap</a></nav>
+  </header>
+
+  <h1>Journal</h1>
+  <p class="intro">How Parallaxa is being built, milestone by milestone, including what didn’t work. Newest first.</p>
+  <article class="entry">
+    <p class="date">6 Dec 2026</p>
+    <h2>A journal, a roadmap and a story</h2>
+    <p>Parallaxa now records its growth in public, on this site. The business plan and the deck moved to v0.5 around a sharper problem.</p>
+    <p class="learned"><b>Learned:</b> Writing it down for others makes you honest about what didn’t work.</p>
+  </article>
+  <article class="entry">
+    <p class="date">5 Dec 2026</p>
+    <h2>The problem underneath</h2>
+    <p>A professor asked what problem I am really solving. The answer: buyer and seller never see each other’s numbers, so the gap is argued instead of explained. Built a seller view that explains a deal to the owner in plain language, and a clickable prototype with buyer, seller and broker views. Chose the DealLens logo: two offset frames, one for each side, with the shared part filled in.</p>
+    <p class="learned"><b>Learned:</b> DealLens doesn’t need to replace brokers or listing sites. It can be the layer that helps information pass between them.</p>
+  </article>
+  <article class="entry">
+    <p class="date">3 Dec 2026</p>
+    <h2>Naming the company</h2>
+    <p>Named the company Parallaxa and put this site up. Rebuilt the DealLens export as a two-page tearsheet: history, a five-year view, coverage in three cases, sources and uses, and exit.</p>
+    <p class="learned"><b>Learned:</b> A company name should outlast its first product.</p>
+  </article>
+  <article class="entry">
+    <p class="date">29 Nov 2026</p>
+    <h2>DealLens goes public</h2>
+    <p>Deal Screen moved to GitHub as a public trial, with a second edition for a Babson course simulation that classmates and professors can use.</p>
+    <p class="learned"><b>Learned:</b> Shipping where people can click is worth more than another round of polishing.</p>
+  </article>
+  <article class="entry">
+    <p class="date">21 Nov 2026</p>
+    <h2>Sources on every claim, and a seller’s lens</h2>
+    <p>An investor in the course simulation wouldn’t read my deal briefs: “a tool’s conclusion isn’t a fact.” Within a weekend every claim carried its source. The same week I added the seller’s lens: an add-back table that reruns every check on the buyer’s earnings, not the seller’s.</p>
+    <p class="learned"><b>Learned:</b> The price gap with a seller is mostly a disagreement about earnings, not about the multiple.</p>
+  </article>
+  <article class="entry">
+    <p class="date">20 Nov 2026</p>
+    <h2>First users</h2>
+    <p>Shared the first trial links. Turned my own investment thesis into a feature, so every user can write theirs.</p>
+    <p class="learned"><b>Learned:</b> What I build for my own deal flow is not yet a product. Other people’s needs show the difference fast.</p>
+  </article>
+  <article class="entry">
+    <p class="date">17 Nov 2026</p>
+    <h2>An offer test, and a forecast</h2>
+    <p>Added an offer test (loan, equity, seller note, earnout, read through every lens) and an optional view of the future next to history. First showcase in Babson’s ETA class.</p>
+    <p class="learned"><b>Learned:</b> Prices differ because each side believes a different future, not only a different history.</p>
+  </article>
+  <article class="entry">
+    <p class="date">12 Nov 2026</p>
+    <h2>Tested on live listings</h2>
+    <p>Deal Screen v0.2 asks first whether you have a buy box; without one, it gives a first look and turns it into a starting buy box. Tested on live Searchfunder listings, which broke it in useful ways. Parked AI roll-ups as a separate idea, not part of DealLens.</p>
+    <p class="learned"><b>Learned:</b> Real listings break a prototype faster than samples. An idea can have potential and still be the wrong thing now.</p>
+  </article>
+  <article class="entry">
+    <p class="date">4 Nov 2026</p>
+    <h2>The first Deal Screen</h2>
+    <p>Built the first buy box and deal screen, and tested it on a live listing.</p>
+    <p class="learned"><b>Learned:</b> Calculators are free commodities. The gap is a buy box used through the whole search.</p>
+  </article>
+  <article class="entry">
+    <p class="date">Late Oct 2026</p>
+    <h2>Ideas that didn’t make it</h2>
+    <p>Started with a one-person consulting firm, then a business selling financial models. Both pointed to the same people: searchers buying small businesses.</p>
+    <p class="learned"><b>Learned:</b> Start small, close to users, and let the first ideas go when they’ve taught you what they can.</p>
+  </article>
+  <footer>
+    <span>Parallaxa · Boston and Paris · Founded by Yashu Huang</span>
+    <span><a href="mailto:yashu@parallaxa.io">yashu@parallaxa.io</a></span>
+  </footer>
+</div>
+</body>
+</html>
