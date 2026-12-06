@@ -31,17 +31,41 @@
   .three h3{font-size:17px;font-weight:600;margin:0 0 6px}
   .three p{margin:0;color:var(--muted);font-size:15.5px}
   .close{font-family:"Source Serif 4",serif;font-size:22px;line-height:1.45;margin:30px 0 0;max-width:680px}
-  .product{background:#fff;border:1px solid var(--line);border-left:6px solid var(--green);padding:28px 30px}
-  .product h3{font-family:"Source Serif 4",serif;font-size:28px;margin:0 0 6px;color:var(--green)}
-  .product p{margin:0 0 14px}
   .btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;padding:10px 18px;font-weight:500;font-size:15px}
   .btn:hover{background:#2a5040}
   .small{font-size:14px;color:var(--muted)}
+  .dl{--navy:#14212e;--or:#d9822b;--g:#1d3a2a;--g2:#2e6b4a;background:#fff;border:1px solid var(--line);border-top:5px solid var(--g2);border-radius:10px;padding:30px 32px 26px;box-shadow:0 10px 30px -18px rgba(20,33,46,.35)}
+  .dl-head{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+  .dl-logo{width:52px;height:52px;flex:none;display:grid;place-items:center;background:#f3f7f4;border:1px solid #d6e4da;border-radius:12px}
+  .dl-logo svg{width:34px;height:34px}
+  .dl h3{font-family:"Source Serif 4",serif;font-size:30px;line-height:1.1;margin:0;color:var(--g)}
+  .dl-sub{margin:2px 0 0;font-size:14.5px;color:var(--muted)}
+  .dl-pill{margin-left:auto;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--g2);background:#eef5f0;border:1px solid #cfe0d4;border-radius:999px;padding:4px 10px;white-space:nowrap}
+  .dl-lead{font-family:"Source Serif 4",serif;font-size:21px;line-height:1.45;margin:0 0 24px;color:var(--ink)}
+  .dl-lead em{font-style:normal;color:var(--g2);font-weight:600}
+  .dl-k{font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+  .lenses{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:24px}
+  .lens{background:#f8f9fa;border:1px solid #e4e7ea;border-top:4px solid;border-radius:8px;padding:12px 14px}
+  .lens b{display:block;font-size:15px;color:var(--navy);margin-bottom:4px}
+  .lens span{display:block;font-size:13.5px;line-height:1.45;color:var(--muted)}
+  .l1{border-top-color:#2e7d4f}.l2{border-top-color:#c0392b}.l3{border-top-color:#d9822b}.l4{border-top-color:#2f5d8a}
+  .parties{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:24px}
+  .parties div{background:#eef5f0;border:1px solid #d6e4da;border-left:4px solid var(--g2);border-radius:8px;padding:14px 16px}
+  .parties b{display:block;font-size:15px;color:var(--g);margin-bottom:4px}
+  .parties span{display:block;font-size:13.5px;line-height:1.45;color:var(--muted)}
+  .dl-cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .dl-btn{background:var(--g);color:#fff;text-decoration:none;padding:11px 20px;border-radius:6px;font-weight:600;font-size:15px}
+  .dl-btn:hover{background:#2a5040}
+  .dl-btn2{color:var(--g);text-decoration:none;padding:10px 16px;border:1.5px solid var(--g);border-radius:6px;font-weight:500;font-size:15px}
+  .dl-btn2:hover{background:#eef5f0}
+  .dl-note{font-size:13.5px;color:var(--muted);margin:14px 0 0}
   footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:14px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   @media (max-width:720px){
     .hero{grid-template-columns:1fr;padding:32px 0 48px}
     h1{font-size:48px}.lead{font-size:22px}
     .three{grid-template-columns:1fr}
+    .lenses{grid-template-columns:1fr 1fr}.parties{grid-template-columns:1fr}
+    .dl{padding:24px 20px}.dl-pill{display:none}
     nav a{margin-left:14px}
   }
 </style>
@@ -89,11 +113,35 @@
 
   <section id="building">
     <p class="tag">What we're building</p>
-    <div class="product">
-      <h3>DealLens</h3>
-      <p>A first read on a small-business acquisition that every side can check. One deal, four lenses: the lender, the investor, the buyer and the seller each see the same deal from where they stand, with a source behind every claim.</p>
-      <a class="btn" href="https://yashu-babson.github.io/DealLens/">Try the prototype</a>
-      <p class="small" style="margin:12px 0 0">An early prototype. Everything you enter stays in your browser.</p>
+    <div class="dl">
+      <div class="dl-head">
+        <span class="dl-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="8.5" y="7.5" width="7" height="9" fill="#d9822b" fill-opacity="0.28"/><rect x="3" y="4" width="12.5" height="12.5" rx="2.5" stroke="#14212e" stroke-width="1.4"/><rect x="8.5" y="7.5" width="12.5" height="12.5" rx="2.5" stroke="#d9822b" stroke-width="1.4"/></svg></span>
+        <div>
+          <h3>DealLens</h3>
+          <p class="dl-sub">Deal screening for searchers</p>
+        </div>
+        <span class="dl-pill">Early prototype</span>
+      </div>
+      <p class="dl-lead">Helping searchers judge a small-business deal <em>before</em> they spend months and money on one that doesn't fit, and helping buyer and seller understand the same numbers.</p>
+      <p class="dl-k">One deal, four lenses</p>
+      <div class="lenses">
+        <div class="lens l1"><b>Lender</b><span>Can this business pay its debt if next year is worse?</span></div>
+        <div class="lens l2"><b>Investor</b><span>How much will my money grow, and how fast?</span></div>
+        <div class="lens l3"><b>Buyer</b><span>Can I build something worth owning on this?</span></div>
+        <div class="lens l4"><b>Seller</b><span>Am I paid what I believe it is worth, and how sure is the money?</span></div>
+      </div>
+      <p class="dl-k">Three parties, one set of numbers</p>
+      <div class="parties">
+        <div><b>Searchers</b><span>A free screen against their own buy box, and a two-page tearsheet for lenders and investors.</span></div>
+        <div><b>Sellers</b><span>A plain-language view of an offer: where buyer and seller agree, where they differ, and what could close the gap.</span></div>
+        <div><b>Brokers</b><span>Offers compared side by side, with buyer access shared one layer at a time.</span></div>
+      </div>
+      <div class="dl-cta">
+        <a class="dl-btn" href="https://yashu-babson.github.io/DealLens/">Open the Deal Screen &rarr;</a>
+        <a class="dl-btn2" href="https://yashu-babson.github.io/DealLens/sample-tearsheet.html">Sample tearsheet</a>
+        <a class="dl-btn2" href="https://yashu-babson.github.io/DealLens/sample-seller-view.html">Sample seller view</a>
+      </div>
+      <p class="dl-note">Samples use fictional data. Everything you enter stays in your browser.</p>
     </div>
   </section>
 
